@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>X Prize Helper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>🏆 X Prize Helper</h2>
+
+    <div class="mode-group">
+        <div class="mode-option">
+            <input type="radio" id="mode1" name="mode" value="1" checked>
+            <label for="mode1">Number Guess Optimizer</label>
+        </div>
+        <div id="mode1-inputs" class="input-group active">
+            <label>Min: <input type="number" id="minVal" value="1"></label>
+            <br>
+            <label>Max: <input type="number" id="maxVal" value="50"></label>
+        </div>
+
+        <div class="mode-option">
+            <input type="radio" id="mode2" name="mode" value="2">
+            <label for="mode2">Prize Frequency Counter</label>
+        </div>
+        <div id="mode2-inputs" class="input-group">
+            <label>Keywords (comma sep):
+                <input type="text" id="keywords" placeholder="red, blue, green"></label>
+        </div>
+
+        <div class="mode-option">
+            <input type="radio" id="mode3" name="mode" value="3">
+            <label for="mode3">Unmentioned Pokemons</label>
+        </div>
+        <div id="mode3-inputs" class="input-group">
+            <p style="font-size: 0.8em; color: #666; margin: 5px 0 0 20px;">
+                Finds 5 Pokemon not mentioned in comments.
+            </p>
+        </div>
+    </div>
+
+    <button id="startBtn">Start Scraping</button>
+    <button id="stopBtn">Stop & Analyze</button>
+
+    <div id="status">Ready</div>
+    <div id="results"></div>
+
+    <div style="margin-top: 15px; text-align: right; font-size: 0.8em;">
+        <button id="debugBtn" style="background:none; border:none; color: #888; cursor: pointer;">[Copy Debug
+            Info]</button>
+    </div>
+
+    <script src="pokemon.js"></script>
+    <script src="logic.js"></script>
+    <script src="popup.js"></script>
+</body>
+
+</html>
